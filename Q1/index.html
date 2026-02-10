@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Murdoch University - International Connections through Shared Interests</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/validate.js"></script>
+    <script src="assets/js/date.js"></script>
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <main>
+    <img src="assets/logo.svg" alt="Murdoch University Logo" style="height: 40px; margin-bottom: 20px;">
+    <div class="content">
+      <div class="message">
+        <h2>International Connections through Shared Interests</h2>
+        <p>
+            Since our inception in 1973, Murdoch University has championed the value of connections; these 
+            connections span cultures, disciplines, and communities globally. Using shared interests as a foundation,
+            we aim to foster meaningful international relationships that transcend borders.
+        </p>
+        <p>
+            By systematically identifying shared pastimes among participants from different regions, this
+            programme facilitates structured opportunities for international interaction. Common interests
+            serve as an organising principle for cross-border engagements, allowing participants to be
+            meaningfully grouped and connected during international programmes, exchanges, and collaborative
+            activities.
+        </p>
+      </div>
+      <form action="https://www.it.murdoch.edu.au/cgi-bin/reply1.pl" method="get">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Daniel Wong" required>
+          <small class="error-message"></small>
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <select id="region-code" name="region-code" required autocomplete="tel-country-code">
+            <option value="+65" selected>+65</option>
+            <option value="+60">+60</option>
+            <option value="+61">+61</option>
+            <option value="+971">+971</option>
+          </select>
+          <input type="tel" id="phone" name="phone" placeholder="8123 4567" required autocomplete="tel-national">
+          <small class="error-message"></small>
+        </div>
+        <div class="field">
+          <label for="day">Date of Birth</label>
+          <input type="text" id="day" name="day" placeholder="DD" maxlength="2" required autocomplete="bday-day">
+          <input type="text" id="month" name="month" placeholder="MM" maxlength="2" required autocomplete="bday-month">
+          <input type="text" id="year" name="year" placeholder="YYYY" maxlength="4" required autocomplete="bday-year">
+          <small class="error-message"></small>
+        </div>
+        <div class="field">
+          <label for="pastime">Preferred Pastime</label>
+          <select id="pastime" name="pastime" required>
+            <option value="" disabled selected>Preferred Pastime</option>
+            <option value="1">Surfing the Web</option>
+            <option value="2">Playing Sport</option>
+            <option value="3">Listening to Music</option>
+            <option value="4">Watching TV</option>
+            <option value="5">Playing Games</option>
+            <option value="6">Community Service</option>
+            <option value="7">Daydreaming</option>
+            <option value="8">Reading</option>
+            <option value="9">Meditation</option>
+          </select>
+          <small class="error-message"></small>
+        </div>
+        <input type="submit" value="Participate">
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>
